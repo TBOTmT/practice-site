@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Портфолио</title>
+    <meta
+      name="description"
+      content="Сайт-портфолио: главная, информация об авторе, примеры работ и контакты."
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="logo" href="#home">Моё портфолио</a>
+
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          type="button"
+          aria-controls="mainNav"
+          aria-expanded="false"
+        >
+          Меню
+        </button>
+
+        <nav class="nav" id="mainNav" aria-label="Основная навигация">
+          <a href="#home">Главная</a>
+          <a href="#about">Обо мне</a>
+          <a href="#works">Работы</a>
+          <a href="#contacts">Контакты</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="container hero-grid">
+          <div>
+            <p class="eyebrow">Сайт-портфолио</p>
+            <h1>Привет! Это сайт-портфолио</h1>
+            <p class="lead">
+              Здесь собраны сведения об авторе, примеры учебных работ и
+              контакты. Сайт сделан на HTML, CSS и JavaScript и подходит для
+              публикации на GitHub Pages.
+            </p>
+            <div class="hero-actions">
+              <a class="button" href="#works">Смотреть работы</a>
+              <a class="button button-secondary" href="#contacts">Связаться</a>
+            </div>
+          </div>
+
+          <img
+            class="avatar"
+            src="images/ava.jpg"
+            alt="Аватар автора сайта"
+            width="320"
+            height="320"
+          />
+        </div>
+      </section>
+
+      <section class="section" id="about">
+        <div class="container">
+          <h2>Обо мне</h2>
+          <p>
+            Меня зовут <strong>Биба</strong>. Я изучаю веб-разработку и создаю
+            учебные проекты на HTML, CSS и JavaScript. В этом портфолио
+            размещены примеры работ, которые показывают навыки вёрстки,
+            адаптивного дизайна и работы с интерактивными элементами.
+          </p>
+          <ul class="facts">
+            <li>HTML5 и семантическая разметка</li>
+            <li>CSS: адаптивная вёрстка, Flexbox, Grid</li>
+            <li>JavaScript: меню, интерактивность, работа с DOM</li>
+            <li>Публикация статических сайтов на GitHub Pages</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="works">
+        <div class="container">
+          <h2>Примеры работ</h2>
+          <p class="section-intro">
+            Ниже — учебные проекты. Изображения являются локальными
+            SVG-заглушками, их можно заменить своими скриншотами.
+          </p>
+
+          <div class="cards">
+            <article class="card">
+              <img
+                src="images/bl.jpg"
+                alt="Превью проекта «Лендинг учебного курса»"
+                width="800"
+                height="500"
+              />
+              <h3>Лендинг учебного курса</h3>
+              <p>
+                Одностраничный сайт с адаптивной вёрсткой, меню и блоками с
+                описанием курса.
+              </p>
+            </article>
+
+            <article class="card">
+              <img
+                src="images/bl.jpg"
+                alt="Превью проекта «Сайт-визитка»"
+                width="800"
+                height="500"
+              />
+              <h3>Сайт-визитка</h3>
+              <p>
+                Небольшой сайт организации с услугами, графиком работы и
+                контактами.
+              </p>
+            </article>
+
+            <article class="card">
+              <img
+                src="images/bl.jpg"
+                alt="Превью проекта «Мини-галерея»"
+                width="800"
+                height="500"
+              />
+              <h3>Мини-галерея</h3>
+              <p>
+                Учебный проект с сеткой изображений и простым интерактивным
+                меню.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="contacts">
+        <div class="container">
+          <h2>Контакты</h2>
+          <p>
+            Для связи можно использовать указанные ниже контакты. Замените их на
+            свои перед публикацией.
+          </p>
+          <ul class="contacts">
+            <li>
+              Email:
+              <a href="mailto:test@example.com">test@example.com</a>
+            </li>
+            <li>
+              GitHub:
+              <a
+                href="https://github.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                >github.com/ваш-профиль</a
+              >
+            </li>
+            <li>Телефон: <a href="tel:+70000000000">+7 000 000-00-00</a></li>
+          </ul>
+          <p class="note">
+            Это учебный проект. На сайте нет реальных персональных данных,
+            паролей и платёжной информации.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>© <span id="year"></span> Сайт-портфолио.</p>
+      </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
